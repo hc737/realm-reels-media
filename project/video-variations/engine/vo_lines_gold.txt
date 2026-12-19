@@ -1,0 +1,16 @@
+0.0|Most of you will scroll past this.
+1.75|That's the problem.
+3.2|You know what to do.
+4.45|You just don't.
+6.0|Monday. Start.
+7.4|Wednesday. Quit.
+8.8|Monday. Start.
+10.2|Wednesday. Quit.
+11.6|You're not stuck.
+12.55|You're looping.
+14.4|Ready?
+15.35|Not yet.
+17.0|The loop breaks the day you start,
+18.6|before you're ready.
+21.0|Day two.
+23.6|Comment "day two" if you're in.
